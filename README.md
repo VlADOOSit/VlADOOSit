@@ -1,4 +1,3 @@
-# Name: Vladyslav Kharkivskyi
 
 VlADOOSit
 
